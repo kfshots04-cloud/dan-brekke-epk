@@ -1971,3 +1971,13 @@ section {
 
     text-align: center;
 }
+
+   img.live-photo-2,
+img.live-photo-3 {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 592 / 600;
+  object-fit: cover;
+  object-position: center 30%;
+}
