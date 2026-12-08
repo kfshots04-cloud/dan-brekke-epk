@@ -90,6 +90,29 @@ section {
     text-transform: uppercase;
 }
 
+.header-band-logo {
+  display: inline-grid;
+  vertical-align: middle;
+}
+
+.header-band-logo > * {
+  grid-area: 1 / 1;
+}
+
+.header-band-logo > span {
+  visibility: hidden;
+  white-space: nowrap;
+}
+
+.header-band-logo > img {
+  display: block;
+  align-self: center;
+  justify-self: center;
+  width: 112%;
+  max-width: none;
+  height: auto;  
+}
+
 .nav-dropdown {
     position: relative;
 }
